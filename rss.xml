@@ -8,12 +8,52 @@
     <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://uptozishu.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>MPChat 2.3.5</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.mpnetworkinc.chat/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.mpnetworkinc.chat/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Messaging, group chats and stablecoin management in one Android app.</description>
+      <category>Finance</category>
+    </item>
+    <item>
       <title>ZishuChat 1.0.0</title>
       <link>https://uptozishu.zishuai.cloud/apps/com.zishu.chat/</link>
       <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.zishu.chat/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <description>Fast, simple messenger: chats, groups, voice &amp; video calls, and themes.</description>
       <category>Social</category>
+    </item>
+    <item>
+      <title>Mukhatati CAD - مخططي 1.0</title>
+      <link>https://uptozishu.zishuai.cloud/apps/dev.pages.daght.cad/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/dev.pages.daght.cad/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Free Arabic CAD drawing tool for plans and designs, in an app.</description>
+      <category>Tools</category>
+    </item>
+    <item>
+      <title>Matchaty 3.5</title>
+      <link>https://uptozishu.zishuai.cloud/apps/dev.pages.matchaty.twa/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/dev.pages.matchaty.twa/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Free football fixtures, kick-off times and results in one screen.</description>
+      <category>Entertainment</category>
+    </item>
+    <item>
+      <title>Sa3rak 2.0</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.khareg.sa3rak/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.khareg.sa3rak/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Live gold, silver and currency prices in one simple screen.</description>
+      <category>Finance</category>
+    </item>
+    <item>
+      <title>Daght 2.0</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.khareg.daght/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.khareg.daght/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Free all-in-one tools: compress, convert, OCR, QR and more.</description>
+      <category>Tools</category>
     </item>
     <item>
       <title>Ustamatch 3.19 (build 40)</title>
