@@ -8,6 +8,14 @@
     <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://uptozishu.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Islam Complete 1.9.52</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.islamcomplete.app/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.islamcomplete.app/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Quran, hadith, tafsir, adhkar and classic Islamic books, with muezzin and prayer times.</description>
+      <category>Education</category>
+    </item>
+    <item>
       <title>Download4Now 1.1.1</title>
       <link>https://uptozishu.zishuai.cloud/apps/com.download4now.app/</link>
       <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.download4now.app/</guid>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 08 Sep 2026 00:00:00 GMT</pubDate>
       <description>Connect with the right people nearby. When someone special is close, your heart rings!</description>
       <category>Social</category>
-    </item>
-    <item>
-      <title>Stardust Student OS v12.8.9</title>
-      <link>https://uptozishu.zishuai.cloud/apps/stardust.studentos/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/stardust.studentos/</guid>
-      <pubDate>Thu, 30 Jul 2026 00:00:00 GMT</pubDate>
-      <description>Stardust Student OS – Your Ultimate Study Companion</description>
-      <category>Education</category>
     </item>
   </channel>
 </rss>
