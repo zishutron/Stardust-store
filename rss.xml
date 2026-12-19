@@ -5,8 +5,16 @@
     <link>https://uptozishu.zishuai.cloud/</link>
     <description>UptoZishu is a free Android app store. Discover, review and download verified APKs of apps and games, updated every few minutes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://uptozishu.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kammel — Computer Skills Prep 4.3.20</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.ahmedgalal.icdl/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.ahmedgalal.icdl/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Free offline study app for computer-skills exam prep, in Arabic and English.</description>
+      <category>Education</category>
+    </item>
     <item>
       <title>مسلم - حفظ وتسميع القرآن 2.3</title>
       <link>https://uptozishu.zishuai.cloud/apps/com.eleven.muslim/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
       <description>Discover, save, and share stunning visual inspiration with lightning-fast cloud sync and custom profiles.</description>
       <category>Social</category>
-    </item>
-    <item>
-      <title>UpCodez: OTT Platform v4.0.1</title>
-      <link>https://uptozishu.zishuai.cloud/apps/com.upcpdez/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.upcpdez/</guid>
-      <pubDate>Fri, 11 Sep 2026 00:00:00 GMT</pubDate>
-      <description>UPCODEZ OTT — Your simple and modern destination for watching videos. Discover, search, and watch your favorite content through a clean, fast, and easy-to-use OTT experience.</description>
-      <category>Entertainment</category>
     </item>
   </channel>
 </rss>
