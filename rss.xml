@@ -8,6 +8,22 @@
     <lastBuildDate>Tue, 22 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://uptozishu.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>Videoled: Video Downloader 13.98</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.walid.vdl/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.walid.vdl/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Browser and video downloader in one app, with clear qualities and sizes</description>
+      <category>Tools</category>
+    </item>
+    <item>
+      <title>Mozkrat El Tafawok - Math Notes 2.1</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.sayedalaeraj.mozkrat/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.sayedalaeraj.mozkrat/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Free Arabic maths notes, ministry exam models with full solutions, and lesson videos for Egyptian students.</description>
+      <category>Education</category>
+    </item>
+    <item>
       <title>Zishu OS v1.0.0</title>
       <link>https://uptozishu.zishuai.cloud/apps/com.zishu.os/</link>
       <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.zishu.os/</guid>
@@ -230,22 +246,6 @@
       <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
       <description>A clean, secure cloud notepad to create, organize, and access your notes anywhere.</description>
       <category>Tools</category>
-    </item>
-    <item>
-      <title>Stardust trader v9.0.8</title>
-      <link>https://uptozishu.zishuai.cloud/apps/stardust.trader/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/stardust.trader/</guid>
-      <pubDate>Sun, 13 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Stardust Trader is a professional paper trading simulator designed for risk-free market learning. Practice real-time trading strategy execution, portfolio management, and analysis without financial risk.</description>
-      <category>Finance</category>
-    </item>
-    <item>
-      <title>Stardust Canvas v12.8.9</title>
-      <link>https://uptozishu.zishuai.cloud/apps/stardust.canvas/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/stardust.canvas/</guid>
-      <pubDate>Sat, 12 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Discover, save, and share stunning visual inspiration with lightning-fast cloud sync and custom profiles.</description>
-      <category>Social</category>
     </item>
   </channel>
 </rss>
