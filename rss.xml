@@ -5,14 +5,22 @@
     <link>https://uptozishu.zishuai.cloud/</link>
     <description>UptoZishu is a free Android app store. Discover, review and download verified APKs of apps and games, updated every few minutes.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://uptozishu.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Nabbo 0.2.4-beta</title>
       <link>https://uptozishu.zishuai.cloud/apps/com.sahalikhon.yoink/</link>
       <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.sahalikhon.yoink/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>Free open-source video and audio downloader. No ads, no account.</description>
+      <category>Tools</category>
+    </item>
+    <item>
+      <title>Fast Downloader 14.03</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.walid.vdl/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.walid.vdl/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Browser and video downloader in one app, with clear qualities and sizes</description>
       <category>Tools</category>
     </item>
     <item>
@@ -22,14 +30,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <description>Slink — eat orbs, grow, boost and top the leaderboard. Free, no ads.</description>
       <category>Games</category>
-    </item>
-    <item>
-      <title>Videoled: Video Downloader 13.99</title>
-      <link>https://uptozishu.zishuai.cloud/apps/com.walid.vdl/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.walid.vdl/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Browser and video downloader in one app, with clear qualities and sizes</description>
-      <category>Tools</category>
     </item>
     <item>
       <title>Mozkrat El Tafawok - Math Notes 2.1</title>
