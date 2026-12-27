@@ -5,8 +5,32 @@
     <link>https://uptozishu.zishuai.cloud/</link>
     <description>UptoZishu is a free Android app store. Discover, review and download verified APKs of apps and games, updated every few minutes.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://uptozishu.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>EMPIRE CHAT 1.0.0</title>
+      <link>https://uptozishu.zishuai.cloud/apps/dev.workers.empirechat/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/dev.workers.empirechat/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Egyptian-Arabic chat and 331 tools. Start as a guest without creating an account.</description>
+      <category>AI</category>
+    </item>
+    <item>
+      <title>EYMRO 1.8.3</title>
+      <link>https://uptozishu.zishuai.cloud/apps/app.eymro.player/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/app.eymro.player/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Free offline music player with beat-synced animated characters.</description>
+      <category>Музыка</category>
+    </item>
+    <item>
+      <title>Slink 1.4.0</title>
+      <link>https://uptozishu.zishuai.cloud/apps/com.slink.game/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.slink.game/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Slink — eat orbs, grow, boost and top the leaderboard. Free, no ads.</description>
+      <category>Games</category>
+    </item>
     <item>
       <title>SnapCraft 1.0.0</title>
       <link>https://uptozishu.zishuai.cloud/apps/com.snapcraft.app/</link>
@@ -22,14 +46,6 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
       <description>Free open-source video and audio downloader. No ads, no account.</description>
       <category>Tools</category>
-    </item>
-    <item>
-      <title>Slink 1.3.0</title>
-      <link>https://uptozishu.zishuai.cloud/apps/com.slink.game/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.slink.game/</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Slink — eat orbs, grow, boost and top the leaderboard. Free, no ads.</description>
-      <category>Games</category>
     </item>
     <item>
       <title>Mozkrat El Tafawok - Math Notes 2.1</title>
@@ -229,22 +245,6 @@
       <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.stardust.business.tycoon/</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
       <description>New game where you manage your business and feel like a CEO</description>
-      <category>Games</category>
-    </item>
-    <item>
-      <title>Stardust Warrior v6.0.8</title>
-      <link>https://uptozishu.zishuai.cloud/apps/stardust.warrior/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/stardust.warrior/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-      <description>Stardust Warrior is a high-octane 3D open-world Zombie Survival FPS! Battle through an army of 50 deadly zombies, drive vehicles, loot ammo, and survive the outbreak. Will you make it out alive?</description>
-      <category>Games</category>
-    </item>
-    <item>
-      <title>Roller splash pro v10.0.8</title>
-      <link>https://uptozishu.zishuai.cloud/apps/roller-splash-pro/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/roller-splash-pro/</guid>
-      <pubDate>Tue, 22 Sep 2026 00:00:00 GMT</pubDate>
-      <description>A puzzle game where you have to color an area with a ball</description>
       <category>Games</category>
     </item>
   </channel>
