@@ -5,8 +5,24 @@
     <link>https://uptozishu.zishuai.cloud/</link>
     <description>UptoZishu is a free Android app store. Discover, review and download verified APKs of apps and games, updated every few minutes.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://uptozishu.zishuai.cloud/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>MoodVerdict v1.0.1</title>
+      <link>https://uptozishu.zishuai.cloud/apps/dev.pages.moodverdict.twa/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/dev.pages.moodverdict.twa/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Your mood picks. Exact verdicts. Zero spoilers.</description>
+      <category>Entertainment</category>
+    </item>
+    <item>
+      <title>EMPIRE CHAT 1.0.0</title>
+      <link>https://uptozishu.zishuai.cloud/apps/dev.workers.empirechat/</link>
+      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/dev.workers.empirechat/</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Egyptian-Arabic AI chat. Start as a guest or sign in to save work.</description>
+      <category>AI</category>
+    </item>
     <item>
       <title>Zishu Strike AR v10.0</title>
       <link>https://uptozishu.zishuai.cloud/apps/com.zishutron.strike/</link>
@@ -14,14 +30,6 @@
       <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
       <description>AR laser tag with real players. Scan, aim, shoot and outlast your friends!</description>
       <category>Games</category>
-    </item>
-    <item>
-      <title>EMPIRE CHAT 1.0.0</title>
-      <link>https://uptozishu.zishuai.cloud/apps/dev.workers.empirechat/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/dev.workers.empirechat/</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Egyptian-Arabic chat and 331 tools. Start as a guest without creating an account.</description>
-      <category>AI</category>
     </item>
     <item>
       <title>EYMRO 1.8.3</title>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <description>Zishu — Your voice-first AI assistant. Talk in Hindi or English, get anything done.</description>
       <category>AI</category>
-    </item>
-    <item>
-      <title>UptoZishu 1.0.0</title>
-      <link>https://uptozishu.zishuai.cloud/apps/com.uptozishu/</link>
-      <guid isPermaLink="true">https://uptozishu.zishuai.cloud/apps/com.uptozishu/</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Discover and install indie Android apps from verified developers.</description>
-      <category>Social</category>
     </item>
   </channel>
 </rss>
